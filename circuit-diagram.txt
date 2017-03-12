@@ -1,0 +1,25 @@
+LED Blinkmuster Projekt - Schaltplan
+=====================================
+
+Komponenten:
+- Arduino Uno
+- LED (eingebaut an Pin 13)
+- Taster
+- 10kΩ Widerstand (Pull-Down für Taster)
+- Steckbrett
+- Jumper-Kabel
+
+Verbindungen:
+-------------
+
+Taster-Schaltung:
+  Pin 2 (Arduino) -------- Taster -------- 5V
+                              |
+                         10kΩ Widerstand
+                              |
+                             GND
+
+LED-Schaltung:
+  Pin 13 (Arduino) - Eingebaute LED (keine externen Bauteile nötig)
+
+Hinweis: Pin 13 hat eine eingebaute LED bei den meisten Arduino Boards
